@@ -1,2 +1,2 @@
-# ML-IN2046-in-TUM
+# ML-IN2064-in-TUM
 Course notes
